@@ -1,16 +1,19 @@
 ## Hi there 👋
+# Manuel-Julián Santiago
 
-<!--
-**veejaymanu01/veejaymanu01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an independent researcher with a professional background in philosophy. My interests focus on analytical philosophy, mathematical logic, the theory and applicability of computation, AI, cognitive sciences, and the scientific study of consciousness.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 Research & Projects
+
+* **[Título de tu artículo sobre TDS](https://github.com)** — Brief paper and statistical modeling notebooks on Signal Detection Theory.
+* **Exploratory Visualizations & Modeling** — Ongoing computational and statistical analyses in cognitive science.
+
+---
+
+### 🌐 Academic Profiles
+
+* **ORCID:** [0009-0002-4631-5246](https://orcid.org)
+
+
