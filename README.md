@@ -1,13 +1,12 @@
 ## Hi there 👋
 # Manuel-Julián Santiago
 
-I am an independent researcher with a professional background in philosophy. My interests focus on analytical philosophy, mathematical logic, the theory and applicability of computation, AI, cognitive sciences, and the scientific study of consciousness.
+I am an independent researcher with a professional background in philosophy. My interests focus on analytical philosophy, mathematical logic, the theory and applicability of computation, AI, cognitive sciences, and the scientific study of consciousness. My style seeks an interdisciplinary and rigorous approach relevant to science.
 
 ---
 
 ### 🔬 Research & Projects
 
-* **[Título de tu artículo sobre TDS](https://github.com)** — Brief paper and statistical modeling notebooks on Signal Detection Theory.
 * **Exploratory Visualizations & Modeling** — Ongoing computational and statistical analyses in cognitive science.
 
 ---
