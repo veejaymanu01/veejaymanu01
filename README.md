@@ -9,6 +9,10 @@ I am an independent researcher with a professional background in philosophy. My 
 
 * **Exploratory Visualizations & Modeling** — Ongoing computational and statistical analyses in cognitive science.
 
+* 📄 [On the Mathematization of Cognitive Processes](./On%20the%20Mathematization%20of%20Cognitive%20Processes.pdf)
+* 📄 [Título de tu segundo artículo](./segundo-articulo.pdf)
+* 📄 [Título de tu tercer artículo](./tercer-articulo.pdf)
+
 ---
 
 ### 🌐 Academic Profiles
