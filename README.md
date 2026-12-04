@@ -16,6 +16,6 @@ I am an independent researcher with a professional background in philosophy. My 
 
 ### 🌐 Academic Profiles
 
-* **ORCID:** [0009-0002-4631-5246](https://orcid.org)
+* **ORCID:** [0009-0002-4631-5246](https://orcid.org/0009-0002-4631-5246)
 
 
