@@ -9,7 +9,7 @@ I am an independent researcher with a professional background in philosophy. My 
 
 * **Exploratory Visualizations & Modeling** — Ongoing computational and statistical analyses in cognitive science.
 
-* 📄 [On the Mathematization of Cognitive Processes]((https://github.com/veejaymanu01/On-the-Mathematization-of-Cognitive-Processes/blob/main/On%20the%20Mathematization%20of%20Cognitive%20Processes.pdf))
+* 📄 [On the Mathematization of Cognitive Processes](https://github.com/veejaymanu01/On-the-Mathematization-of-Cognitive-Processes/blob/main/On%20the%20Mathematization%20of%20Cognitive%20Processes.pdf)
 
 
 ---
